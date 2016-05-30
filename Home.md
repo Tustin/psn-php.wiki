@@ -5,6 +5,7 @@ This wiki will provide documentation for the PSN-PHP API wrapper. The purpose of
 * Manage your friends
 * Send messages and read recent messages
 * View trophies
+
 ... and much more. 
 
 I will be constantly updating this repo with new functionalities so if you like what you see, please star this project! 
