@@ -1,12 +1,12 @@
 ## Authentication
-Now that you've setup the base of your project, you'll probably want to authenticate your PSN account. All the class files are separated under namespaces, with the Authentication class being under `PSN\Auth`. The Authentication class also contains a custom exception class for catching errors during the login process. These can range from using invalid credentials to being banned/suspended from PSN.
+Now that you've setup the base of your project, you'll probably want to authenticate your PSN account. All the classes for this project are namespaced under `PSN`. The Authentication class also contains a custom exception class for catching errors during the login process. These can range from using invalid credentials to being banned/suspended from PSN.
 
 ````````php
 try 
 {
-    $account = new \PSN\Auth\Auth("test@psn.com", "password");
+    $account = new \PSN\Auth("test@psn.com", "password");
 } 
-catch (\PSN\Auth\PSNAuthException $e)
+catch (\PSN\PSNAuthException $e)
 {
     header("Content-Type: application/json");
     die($e->GetError());
