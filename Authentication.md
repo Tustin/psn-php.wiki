@@ -12,7 +12,7 @@ catch (\PSN\PSNAuthException $e)
     die($e->GetError());
 }
 ``````
-The example above will try to authenticate the credentials, but in the even of an exception, it will output the error to the page and kill the script. The GetError function returns a JSON object with an error code and a proper error message.
+The example above will try to authenticate the credentials, but in the event of an exception, it will output the error to the page and kill the script. The GetError function returns a JSON object with an error code and a proper error message.
 
 Ideally you would want to parse the error (either by error code or message) and display a proper error on the page rather than the JSON code.
 
