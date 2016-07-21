@@ -1,9 +1,9 @@
 ## Users
-After authenticating successfully, you can interact with the other classes in the project. The User class, which is namespaced under `PSN\Users`, lets you grab user information for yourself and others, along with grabbing a user's activity and eventually more. For now, you can use the class like so:
+After authenticating successfully, you can interact with the other classes in the project. The User class lets you grab user information for yourself and others, along with grabbing a user's activity and eventually more. For now, you can use the class like so:
 ``````php
-$user = new \PSN\Users\User($account->GetAccessToken());
+$user = new \PSN\User($account->GetTokens());
 ``````
-You will see the function `GetAccessToken` quite often. This is required for sending requests to the API as your PSN account. Much like any other private key, you **should not** give this out. The tokens expire pretty quickly, but while the token is still active, anyone can use it and do as they please.
+The User class requires an array of tokens to be passed to the constructor. The tokens were explained in the Authentication part of the Wiki so please refer to that page for an explanation of the tokens.
 
 ### My PSN Info
 Now that you've created a new user object, you can interact with the functions inside this class. Let's grab our user info and store it in a variable called `$me`:
